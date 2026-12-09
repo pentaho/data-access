@@ -183,7 +183,7 @@ public class MetadataServiceUtil extends PentahoBase {
     if ( c.getAggregationType() != null ) {
       defaultAggType = c.getAggregationType();
     }
-    if ( !aggTypes.contains( defaultAggType ) ) {
+    if ( !aggTypes.contains( defaultAggType.name() ) ) {
       aggTypes.add( defaultAggType.name() );
     }
     col.setAggTypes( aggTypes.toArray( new String[ aggTypes.size() ] ) );
